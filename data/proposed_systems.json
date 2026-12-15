@@ -1,111 +1,221 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-15",
   "systems": [
     {
       "key": "trump_class_battleship",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-15",
       "sources": [
-        "Conceptual; cost framed by CBO armored-warship/CVN order of magnitude",
-        "Survivability per public ASBM/ASCM threat analyses (CSIS Missile Threat)"
-      ]
+        "https://dsm.forecastinternational.com/2026/05/27/the-navys-golden-fleet-has-a-price-problem",
+        "https://www.fpri.org/article/2026/05/the-golden-fleet-on-paper-ambition-meets-strategic-contradiction",
+        "https://www.usni.org/magazines/proceedings/2026/july/rebuilding-arsenal-realistic-path-building-larger-more-capable-us",
+        "https://tavily.com/knowledge/company/PWlnVrvQTZuw"
+      ],
+      "related_news": [
+        "https://dsm.forecastinternational.com/2026/05/27/the-navys-golden-fleet-has-a-price-problem",
+        "https://www.fpri.org/article/2026/05/the-golden-fleet-on-paper-ambition-meets-strategic-contradiction",
+        "https://www.usni.org/magazines/proceedings/2026/july/rebuilding-arsenal-realistic-path-building-larger-more-capable-us",
+        "https://tavily.com/knowledge/company/PWlnVrvQTZuw"
+      ],
+      "unit_cost_musd": 17000.0
     },
     {
       "key": "b21_raider",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-15",
       "sources": [
-        "USAF/GAO B-21 program public estimates",
-        "CBO long-range strike analyses"
-      ]
+        "https://envantermedya.com/en/en-b-21-raider",
+        "https://clashreport.com/defense/articles/b-21-raider-stealth-bomber-explained-t8jax20eboh",
+        "https://www.facebook.com/themilitarychannelusa/posts/read-at-roughly-700-million-per-aircraft-the-northrop-grumman-b-21-raider-is-the/122254299074902462",
+        "https://simpleflying.com/how-many-b-21-raiders-northrop-grumman-plans-to-produce-annually"
+      ],
+      "related_news": [
+        "https://envantermedya.com/en/en-b-21-raider",
+        "https://clashreport.com/defense/articles/b-21-raider-stealth-bomber-explained-t8jax20eboh",
+        "https://www.facebook.com/themilitarychannelusa/posts/read-at-roughly-700-million-per-aircraft-the-northrop-grumman-b-21-raider-is-the/122254299074902462",
+        "https://simpleflying.com/how-many-b-21-raiders-northrop-grumman-plans-to-produce-annually"
+      ],
+      "unit_cost_musd": 550.0
     },
     {
       "key": "columbia_ssbn",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-15",
       "sources": [
-        "CBO/CRS Columbia-class estimates (public)"
-      ]
+        "https://www.facebook.com/militaryviral/videos/inside-the-us-navys-132-billion-columbia-class-submarine-program-the-us-navys-13/4706338606346782",
+        "https://en.namu.wiki/w/%EC%BB%AC%EB%9F%BC%EB%B9%84%EC%95%84%EA%B8%89%20%EC%9E%A0%EC%88%98%ED%95%A8",
+        "https://defence-blog.com/northrop-grumman-gets-86-9m-for-columbia-dreadnought-missile-launchers",
+        "https://www.marketresearchfuture.com/reports/submarine-market-4571"
+      ],
+      "related_news": [
+        "https://www.facebook.com/militaryviral/videos/inside-the-us-navys-132-billion-columbia-class-submarine-program-the-us-navys-13/4706338606346782",
+        "https://en.namu.wiki/w/%EC%BB%AC%EB%9F%BC%EB%B9%84%EC%95%84%EA%B8%89%20%EC%9E%A0%EC%88%98%ED%95%A8",
+        "https://defence-blog.com/northrop-grumman-gets-86-9m-for-columbia-dreadnought-missile-launchers",
+        "https://www.marketresearchfuture.com/reports/submarine-market-4571"
+      ],
+      "unit_cost_musd": 9150.0
     },
     {
       "key": "ddgx_destroyer",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-15",
       "sources": [
         "CBO/CRS DDG(X) program estimates (public)"
+      ],
+      "related_news": [
+        "https://tavily.com/knowledge/company/ZR6RRRwsdruF"
       ]
     },
     {
       "key": "constellation_ffg",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-15",
       "sources": [
-        "GAO/CRS FFG-62 program reports (public)"
-      ]
+        "https://en.wikipedia.org/wiki/Constellation-class_frigate",
+        "https://www.yahoo.com/news/us/articles/us-navy-eyes-79-lightweight-192048629.html",
+        "https://www.usni.org/magazines/proceedings/2026/december/big-ships-big-magazines-better-you-think",
+        "https://www.instagram.com/p/DgIvXA8DDZy"
+      ],
+      "related_news": [
+        "https://en.wikipedia.org/wiki/Constellation-class_frigate",
+        "https://www.yahoo.com/news/us/articles/us-navy-eyes-79-lightweight-192048629.html",
+        "https://www.usni.org/magazines/proceedings/2026/december/big-ships-big-magazines-better-you-think",
+        "https://www.instagram.com/p/DgIvXA8DDZy"
+      ],
+      "unit_cost_musd": 1280.0
     },
     {
       "key": "ngad_fighter",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-15",
       "sources": [
         "USAF NGAD public statements; CSIS/CBO analyses"
+      ],
+      "related_news": [
+        "https://en.wikipedia.org/wiki/Boeing_F-47",
+        "https://www.facebook.com/unboxfactory/posts/the-us-air-force-has-selected-boeing-to-develop-the-f-47-its-next-generation-air/1197991009218614",
+        "https://www.twz.com/air/the-story-of-the-next-generation-air-dominance-program-that-gave-birth-to-the-f-47-from-its-creator",
+        "https://militarnyi.com/en/news/f-47-fighter-jet-development-costs-rise-by-400-million"
       ]
     },
     {
       "key": "cca_increment1",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-15",
       "sources": [
-        "USAF CCA program public statements; CSIS/CBO analyses"
-      ]
+        "https://www.fortunebusinessinsights.com/collaborative-combat-aircraft-market-117518",
+        "https://www.baesystems.com/en/what-we-do/air/collaborative-combat-aircraft",
+        "https://www.facebook.com/RepDaveJoyce/posts/collaborative-combat-aircraft-are-critical-to-the-future-of-american-airpower-an/1714307673394889",
+        "https://tavily.com/knowledge/company/1Q3UHsu7ZJsL"
+      ],
+      "related_news": [
+        "https://www.fortunebusinessinsights.com/collaborative-combat-aircraft-market-117518",
+        "https://www.baesystems.com/en/what-we-do/air/collaborative-combat-aircraft",
+        "https://www.facebook.com/RepDaveJoyce/posts/collaborative-combat-aircraft-are-critical-to-the-future-of-american-airpower-an/1714307673394889",
+        "https://tavily.com/knowledge/company/1Q3UHsu7ZJsL"
+      ],
+      "unit_cost_musd": 550.0
     },
     {
       "key": "sentinel_icbm",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-15",
       "sources": [
         "USAF/GAO Sentinel program; public Nunn-McCurdy reporting"
+      ],
+      "related_news": [
+        "https://www.facebook.com/TheMachinesDaily/posts/the-us-air-force-has-awarded-amentum-a-contract-worth-up-to-524-billion-to-keep-/122150715333222208",
+        "https://en.wikipedia.org/wiki/Vandenberg_Space_Force_Base",
+        "https://tavily.com/knowledge/company/BTucldtOYDGd",
+        "https://tavily.com/knowledge/company/KehQiDM6OPNT"
       ]
     },
     {
       "key": "sda_leo_layer",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-15",
       "sources": [
-        "Space Development Agency public tranches; CSIS analyses"
-      ]
+        "https://apogee-magazine.com/features/targeting-commercial-space",
+        "https://tavily.com/knowledge/company/cOowtdjnz3XH",
+        "https://www.fortunebusinessinsights.com/space-based-missile-warning-and-tracking-systems-market-118669",
+        "https://nextspaceflight.com/launches/details/8335"
+      ],
+      "related_news": [
+        "https://apogee-magazine.com/features/targeting-commercial-space",
+        "https://tavily.com/knowledge/company/cOowtdjnz3XH",
+        "https://www.fortunebusinessinsights.com/space-based-missile-warning-and-tracking-systems-market-118669",
+        "https://nextspaceflight.com/launches/details/8335"
+      ],
+      "unit_cost_musd": 74.0
     },
     {
       "key": "type055_destroyer",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-15",
       "sources": [
-        "Public PLAN order-of-battle analyses (USNI, CSIS)"
-      ]
+        "https://en.wikipedia.org/wiki/Type_055_destroyer",
+        "https://www.armyrecognition.com/news/navy-news/2026/china-unveils-upgraded-type-055-destroyer-zhuhai-with-greater-missile-capacity-than-us-destroyers",
+        "https://www.globalsecurity.org/military/world/china/type-055.htm",
+        "https://militarywatchmagazine.com/article/china-type055-super-destroyers-service-accelerated"
+      ],
+      "related_news": [
+        "https://en.wikipedia.org/wiki/Type_055_destroyer",
+        "https://www.armyrecognition.com/news/navy-news/2026/china-unveils-upgraded-type-055-destroyer-zhuhai-with-greater-missile-capacity-than-us-destroyers",
+        "https://www.globalsecurity.org/military/world/china/type-055.htm",
+        "https://militarywatchmagazine.com/article/china-type055-super-destroyers-service-accelerated"
+      ],
+      "unit_cost_musd": 6000.0
     },
     {
       "key": "type003_carrier",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-15",
       "sources": [
         "USNI/CSIS public PLAN carrier analyses"
+      ],
+      "related_news": [
+        "https://meta-defense.fr/en/2026/12/13/type-004-production-serie",
+        "https://theaviationist.com/2026/11/16/chinas-fourth-aircraft-carrier-satellite-images",
+        "https://www.youtube.com/watch?v=Mxt5IL6bafg",
+        "https://cnaws.in/articles/china-s-aircraft-carriers-beyond-the-first-island-chain-implications-for-indo-pacific-security"
       ]
     },
     {
       "key": "df17_hgv",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-15",
       "sources": [
         "CSIS Missile Threat; DoD China Military Power Report"
+      ],
+      "related_news": [
+        "https://www.facebook.com/groups/346735499382018/posts/2106714493384101",
+        "https://www.pravda.com.ua/eng/articles/2026/12/05/8065831",
+        "https://www.instagram.com/p/Dgqa2xcI4xp",
+        "https://www.scmp.com/news/china/military/article/3377027/chinas-upgraded-df-17-missiles-could-reduce-us-bases-japan-ashes-report-says"
       ]
     },
     {
       "key": "df41_icbm",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-15",
       "sources": [
         "CSIS Missile Threat; DoD China Military Power Report"
+      ],
+      "related_news": [
+        "https://tavily.com/knowledge/company/MSVmSFVNhKUr"
       ]
     },
     {
       "key": "j35_fighter",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-15",
       "sources": [
         "USNI/CSIS public PLAAF/PLAN aviation analyses"
+      ],
+      "related_news": [
+        "https://www.twz.com/air/chinas-new-lightweight-stealth-fighter-aimed-at-export-market",
+        "https://en.wikipedia.org/wiki/Fifth-generation_fighter",
+        "https://interestingengineering.com/military/china-deliver-5th-gen-stealth-fighter-jet",
+        "https://defencesecurityasia.com/en/pakistan-china-j-35-stealth-fighter-india"
       ]
     },
     {
       "key": "h20_bomber",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-15",
       "sources": [
         "DoD China Military Power Report; public PLAAF analyses"
+      ],
+      "related_news": [
+        "https://www.youtube.com/watch?v=8wHyfkpMcKU",
+        "https://aerocorner.com/blog/chinese-bombers",
+        "https://www.youtube.com/watch?v=Xkp2KVP3X1A",
+        "https://www.twz.com/air/how-chinas-stealth-technology-stacks-up-according-to-ex-air-force-secretary-frank-kendall"
       ]
     }
   ]
